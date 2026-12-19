@@ -38,3 +38,8 @@ ISP glitch or carrier throttling. It combines a zero-dependency Python hub with
 SQLite storage and a Prometheus `/metrics` endpoint, a non-root multi-arch
 Docker agent for wired ISPs, and a rooted Android cellular sensor pinned to
 mobile data via Linux UID policy routing.
+
+## Contact
+
+Open to work — IT support, networks/infrastructure, or AI-assisted automation.
+Telegram: [@Telega47](https://t.me/Telega47) · Email: denistyt0102@gmail.com
