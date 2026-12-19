@@ -1,7 +1,7 @@
 Hi, I'm Denis.
 
-I like networks, servers and routers. I write code with AI and test
-everything on real hardware and real users.
+I like networks, servers and routers. AI is my coding tool — I decide what to
+build, and test and debug everything on real hardware and real users.
 
 ## TripleX
 
@@ -28,3 +28,13 @@ Full story in Russian: https://habr.com/ru/articles/1087394/
 
 If you have this router (Ver:1.30 on the label), forum thread:
 https://forum.openwrt.org/t/tp-link-ex220-v1-mts-128-mb-parallel-nand-testers-wanted/253586
+
+## quorum-edge-sensors
+
+https://github.com/KNIGAZV/quorum-edge-sensors
+
+Distributed quorum network monitoring built to avoid false alarms from a single
+ISP glitch or carrier throttling. It combines a zero-dependency Python hub with
+SQLite storage and a Prometheus `/metrics` endpoint, a non-root multi-arch
+Docker agent for wired ISPs, and a rooted Android cellular sensor pinned to
+mobile data via Linux UID policy routing.
