@@ -39,6 +39,14 @@ SQLite storage and a Prometheus `/metrics` endpoint, a non-root multi-arch
 Docker agent for wired ISPs, and a rooted Android cellular sensor pinned to
 mobile data via Linux UID policy routing.
 
+## VoyagerRDP
+
+https://github.com/KNIGAZV/VoyagerRDP
+
+Enhanced KRdp fork for KDE Plasma 6 Wayland adding multi-monitor NVENC
+encoding, a phone virtual display, PipeWire RDPSND audio, and native
+`/dev/uinput` input handling.
+
 ## Contact
 
 Open to work — IT support, networks/infrastructure, or AI-assisted automation.
