@@ -51,7 +51,3 @@ encoding, a phone virtual display, PipeWire RDPSND audio, and native
 
 Open to work — IT support, networks/infrastructure, or AI-assisted automation.
 Telegram: [@Telega47](https://t.me/Telega47) · Email: denistyt0102@gmail.com
-
----
-
-Portfolio & printable RU/EN resume: https://knigazv.github.io/
