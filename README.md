@@ -39,6 +39,10 @@ SQLite storage and a Prometheus `/metrics` endpoint, a non-root multi-arch
 Docker agent for wired ISPs, and a rooted Android cellular sensor pinned to
 mobile data via Linux UID policy routing.
 
+## Other upstream contributions
+
+- [XTLS/Xray-core#7775](https://github.com/XTLS/Xray-core/pull/7775) — fixed a panic on SOCKS5 `UDP ASSOCIATE` when `settings.ip` is `""`, merged December 2026.
+
 ## VoyagerRDP
 
 https://github.com/KNIGAZV/VoyagerRDP
